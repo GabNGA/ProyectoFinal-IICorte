@@ -132,7 +132,7 @@ namespace AnalisisProgramacion
             while (iR < n2) arr[k++] = R[iR++];
         }
 
-        // Jump Search
+        // Jump Search -
         private void btnJumpSearch_Click(object sender, EventArgs e)
         {
             if (lstOrdenada.DataSource == null) { MessageBox.Show("Ordena los datos primero."); return; }
